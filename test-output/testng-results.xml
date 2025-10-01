@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-01T16:54:00 BST" name="Amazon Suite" finished-at="2025-10-01T16:54:17 BST" duration-ms="16595">
+    <groups>
+    </groups>
+    <test started-at="2025-10-01T16:54:00 BST" name="Chrome Test" finished-at="2025-10-01T16:54:14 BST" duration-ms="13566">
+      <class name="Test.Devops">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Test.Devops@51399530]" started-at="2025-10-01T16:54:00 BST" name="setUp" finished-at="2025-10-01T16:54:08 BST" duration-ms="7311" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchLaptop()[pri:0, instance:Test.Devops@51399530]" started-at="2025-10-01T16:54:08 BST" name="testSearchLaptop" finished-at="2025-10-01T16:54:13 BST" duration-ms="5011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchLaptop -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.Devops@51399530]" started-at="2025-10-01T16:54:13 BST" name="tearDown" finished-at="2025-10-01T16:54:14 BST" duration-ms="1193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.Devops -->
+    </test> <!-- Chrome Test -->
+    <test started-at="2025-10-01T16:54:00 BST" name="Edge Test" finished-at="2025-10-01T16:54:17 BST" duration-ms="16105">
+      <class name="Test.Devops">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Test.Devops@6c40365c]" started-at="2025-10-01T16:54:00 BST" name="setUp" finished-at="2025-10-01T16:54:08 BST" duration-ms="7458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchLaptop()[pri:0, instance:Test.Devops@6c40365c]" started-at="2025-10-01T16:54:08 BST" name="testSearchLaptop" finished-at="2025-10-01T16:54:16 BST" duration-ms="8235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchLaptop -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.Devops@6c40365c]" started-at="2025-10-01T16:54:16 BST" name="tearDown" finished-at="2025-10-01T16:54:17 BST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.Devops -->
+    </test> <!-- Edge Test -->
+    <test started-at="2025-10-01T16:54:00 BST" name="Firefox Test" finished-at="2025-10-01T16:54:17 BST" duration-ms="16595">
+      <class name="Test.Devops">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Test.Devops@77f1baf5]" started-at="2025-10-01T16:54:00 BST" name="setUp" finished-at="2025-10-01T16:54:11 BST" duration-ms="10805" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchLaptop()[pri:0, instance:Test.Devops@77f1baf5]" started-at="2025-10-01T16:54:11 BST" name="testSearchLaptop" finished-at="2025-10-01T16:54:15 BST" duration-ms="3519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchLaptop -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.Devops@77f1baf5]" started-at="2025-10-01T16:54:15 BST" name="tearDown" finished-at="2025-10-01T16:54:17 BST" duration-ms="2226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.Devops -->
+    </test> <!-- Firefox Test -->
+  </suite> <!-- Amazon Suite -->
+</testng-results>

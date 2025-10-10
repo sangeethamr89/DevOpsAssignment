@@ -12,13 +12,10 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
-
-
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.Duration;
 import java.util.List;
-
 public class Devops {
 	
 	private WebDriver driver;
@@ -48,7 +45,6 @@ public class Devops {
 	driver = new RemoteWebDriver(new URL(GRID_URL), capabilities);
 	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	}
-
 
 	@Test
 	public void testSearchLaptop() {

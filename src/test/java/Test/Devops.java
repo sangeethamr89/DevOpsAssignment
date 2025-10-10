@@ -41,8 +41,7 @@ public class Devops {
 	default:
 	throw new IllegalArgumentException("Unsupported browser: " + browser);
 	}
-	
-	driver = new RemoteWebDriver(new URL(GRID_URL), capabilities);
+		driver = new RemoteWebDriver(new URL(GRID_URL), capabilities);
 	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	}
 
@@ -51,10 +50,7 @@ public class Devops {
 	driver.get("https://www.amazon.in");
 	String title = driver.getTitle();
     System.out.println("Page title: " + title);
-
 	}
-
-
 	@AfterMethod
 	public void tearDown() {
 	if (driver != null) {
